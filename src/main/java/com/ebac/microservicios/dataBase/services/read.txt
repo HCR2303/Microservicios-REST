@@ -1,0 +1,9 @@
+En este apartado se crean clases a las que se les inyecta la dependencia de su
+interfaz de Repositorio para implementar sus métodos. Aunque se puede colocar la anotación de
+@Component se declara como @Service por buenas prácticas.
+
+Al ser una clase de servicio, los métodos peden llevar algunas validaciónes previas al ejecutar
+peticiones HTTP (métodos CRUD).
+
+NOTA: las peticiones en estas clases solo corresponden a sus respectivos objetos (en el ejemplo
+crear, leer, actualizar o eliminar teléfonos o usuarios respectivamente)

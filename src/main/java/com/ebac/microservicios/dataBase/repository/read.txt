@@ -1,0 +1,3 @@
+En esta carpeta se crean INTERFACES que EXTIENDEN la interfaz de JpaRepository cuya
+función es agregar funcionalidad de HTTP request por lo que es común no agregar mas
+funcionalidad

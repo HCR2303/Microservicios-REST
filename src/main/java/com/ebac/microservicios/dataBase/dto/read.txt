@@ -1,0 +1,3 @@
+Estas clases son los POJO's necesarios para la base de datos a utilizar.
+Son objetos cuyo propósito es contemplar la interacción con otros objetos
+de las bases de datos.

@@ -1,0 +1,19 @@
+En este apartado se colocan las clases que interactuarán con las clases de SERVICIO
+por lo que tienen inyectado como atributo a dichas clases con @Autowired ClaseServicio
+
+Estas clases no llevan lógica de negocio, su trabajo es manejar las peticiones HTTP
+(GET, POST, PUT y DELETE). Estas clases manejan la clase ResponseEntity de SpringBoot
+para transformar de Objeto Java a JSON dependiendo el caso.
+
+Se utilizan anotaciones con las que se dirigen los métodos como ENDPOINTs
+
+@GetMapping("")---> donde "" es el URI del ENDPOINT
+    @PathValue ---> se utiliza como anotación para parámetro de método para valores
+    @RequestBoby ---> anotación de parámetro para objetos
+
+@PostMapping("")---> donde "" es el URI del ENDPOINT
+@PutMapping("")---> donde "" es el URI del ENDPOINT
+@DeleteMapping("")---> donde "" es el URI del ENDPOINT
+
+La clase ResponseWrapper tiene el propósito de encapsular la respuesta de un ResposeEntity
+para dar detalles o manipulaciones de la respuesta entregada por un ResponseEntity
