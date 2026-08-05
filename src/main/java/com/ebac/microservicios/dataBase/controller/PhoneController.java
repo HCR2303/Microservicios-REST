@@ -18,47 +18,51 @@ public class PhoneController {
     PhoneService phoneService;
 
     @GetMapping("/Teléfonos")
-    public ResponseEntity<List<Phone>> getPhoneList(){
+    public ResponseWrapper<List<Phone>> getPhoneList(){
         List<Phone> response=phoneService.getListPhone();
         if (response.isEmpty()) {
-            return ResponseEntity.noContent().build();
+            return new ResponseWrapper<>(false,"No existen teléfonos",ResponseEntity.noContent().build());
         }else{
-            return ResponseEntity.ok(response);
+            return new ResponseWrapper<>(true, "Lista de teléfonos encontrada",ResponseEntity.ok(response));
         }
     }
 
     @GetMapping("/Teléfonos/{id}")
     public ResponseEntity<Phone> getPhoneById(@PathVariable Long id){
         Optional<Phone> response=phoneService.getPhoneByID(id);
-        return response.map(ResponseEntity::ok).orElseGet(()->ResponseEntity.notFound().build());
+        return response.map(phone ->
+                new ResponseWrapper(true,"Teléfono encontrado",ResponseEntity.ok(response)))
+                .orElseGet(
+                ()->new ResponseWrapper<>(false,"Teléfono no encontrado",ResponseEntity.notFound().build()));
     }
 
     @PostMapping("/Teléfonos")
-    public ResponseEntity<Phone> createPhone(@RequestBody Phone phone) throws URISyntaxException {
+    public ResponseWrapper<Phone> createPhone(@RequestBody Phone phone) throws URISyntaxException {
         phoneService.createPhone(phone);
-        return ResponseEntity.created(new URI("http://localhost/8081/Teléfonos")).build();
+        return new ResponseWrapper<>(true,"Telefono creado exitosamente",
+                ResponseEntity.created(new URI("http://localhost/8081/Teléfonos")).build()) ;
     }
 
     @PutMapping("/Teléfonos/{id}")
-    public ResponseEntity<Phone> updatePhoneById(@RequestBody Phone phone,@PathVariable Long id){
+    public ResponseWrapper<Phone> updatePhoneById(@RequestBody Phone phone,@PathVariable Long id){
         Optional<Phone> response=phoneService.getPhoneByID(id);
         if (response.isPresent()){
             phone.setIdPhone(response.get().getIdPhone());
             phoneService.updatePhone(phone);
-            return ResponseEntity.accepted().build();
+            return new ResponseWrapper<>(true,"Teléfono actualizado exitosamente",ResponseEntity.accepted().build()) ;
         }else{
-            return ResponseEntity.notFound().build();
+            return new ResponseWrapper<>(false,"Teléfono no encontrado",ResponseEntity.notFound().build()) ;
         }
     }
 
     @DeleteMapping("/Teléfonos/{id}")
-    public ResponseEntity<Phone> deletePhoneById(Long id){
+    public ResponseWrapper<Phone> deletePhoneById(Long id){
         Optional<Phone> response=phoneService.getPhoneByID(id);
         if (response.isPresent()){
             phoneService.deletePhone(id);
-            return  ResponseEntity.accepted().build();
+            return new ResponseWrapper<>(true,"Teléfono eliminado exitosamente",ResponseEntity.accepted().build()) ;
         }else {
-            return ResponseEntity.notFound().build();
+            return new ResponseWrapper<>(false,"Telefono no encontrado",ResponseEntity.notFound().build());
         }
     }
 }

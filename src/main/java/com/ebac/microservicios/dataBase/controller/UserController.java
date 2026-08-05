@@ -29,37 +29,42 @@ public class UserController {
     }
 
     @GetMapping("/Usuarios/{id}")
-    public ResponseEntity<Usuario> getUserById(@PathVariable Long id){
+    public ResponseWrapper<Usuario> getUserById(@PathVariable Long id){
         Optional<Usuario> response=userService.getUserByID(id);
-        return response.map(ResponseEntity::ok).orElseGet(()->ResponseEntity.notFound().build());
+
+        return response.map(user->
+            new ResponseWrapper<>(true,"Usuario encontrado",ResponseEntity.ok(user)))
+            .orElseGet(()->
+            new ResponseWrapper<>(false,"Usuario no encontrado", ResponseEntity.notFound().build()));
     }
 
     @PostMapping("/Usuarios")
-    public ResponseEntity<Usuario> createUser(@RequestBody Usuario usuario) throws URISyntaxException {
+    public ResponseWrapper<Usuario> createUser(@RequestBody Usuario usuario) throws URISyntaxException {
         userService.createUser(usuario);
-        return ResponseEntity.created(new URI("http://localhost/8081/usuarios")).build();
+        ResponseEntity<Usuario> responseEntity= ResponseEntity.created(new URI("http://localhost/8081/Usuarios")).build();
+        return new ResponseWrapper<>(true,"Usuario creado exitosamente", responseEntity);
     }
 
     @PutMapping("/Usuarios/{id}")
-    public ResponseEntity<Usuario> updateUserById(@RequestBody Usuario usuario,@PathVariable Long id){
+    public ResponseWrapper<Usuario> updateUserById(@RequestBody Usuario usuario,@PathVariable Long id){
         Optional<Usuario> userOptional=userService.getUserByID(id);
         if (userOptional.isPresent()){
             usuario.setIdUser(userOptional.get().getIdUser());
             userService.updateUser(usuario);
-            return ResponseEntity.accepted().build();
+            return new ResponseWrapper<>(true,"Usuario actualizado exitosamente",ResponseEntity.accepted().build()) ;
         }else{
-            return ResponseEntity.notFound().build();
+            return new ResponseWrapper<>(false, "No se encuentra usuario para actualizar",ResponseEntity.notFound().build());
         }
     }
 
     @DeleteMapping("/Usuarios/{id}")
-    public ResponseEntity<Usuario> deleteUserById(Long id){
+    public ResponseWrapper<Usuario> deleteUserById(Long id){
         Optional<Usuario> usuario =userService.getUserByID(id);
         if (usuario.isPresent()){
             userService.deleteUser(id);
-            return  ResponseEntity.accepted().build();
+            return  new ResponseWrapper<>(true, "Usuario eliminado con exito",ResponseEntity.accepted().build());
         }else {
-            return ResponseEntity.notFound().build();
+            return new ResponseWrapper<>(false,"Usuario no encontrado",ResponseEntity.notFound().build());
         }
     }
 }
