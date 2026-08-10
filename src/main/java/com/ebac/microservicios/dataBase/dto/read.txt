@@ -1,3 +1,30 @@
 Estas clases son los POJO's necesarios para la base de datos a utilizar.
 Son objetos cuyo propósito es contemplar la interacción con otros objetos
 de las bases de datos.
+
+Gracias a la librería de spring y lombock se cuenta con anotaciones que facilitan la creación de código
+como:
+
+@Data ---> Establece constructores Getters y Setters en la clase dada
+@Entity ---> Establece la clase como una entidad que se encontrara como un objeto en una Base de Datos
+@Table(name = "Usuarios") ---> Establece el nombre de la tabla donde se encontrará el objeto
+    @Id ---> Marca una propiedad como identificador principal
+        @GeneratedValue(strategy = GenerationType.IDENTITY) ---> Se utiliza junto con ID para gestionar la
+                                                                 autocreación del valor de ID, donde:
+    @OneToMany(mappedBy = "usuario",cascade = CascadeType.ALL) ---> Se utiliza para informar de la relación de una
+                                                                    propiedad con otro objeto (uno a muchos).
+                                                                    donde:
+                                                                    "mappedBy" es para indicar el nombre de como se
+                                                                    llamará la propiedad en un JSON o DB.
+                                                                    "CascadeType.ALL" es la indicación de una propiedad
+                                                                    atómica (se borra y borra sus relaciones)
+
+        @JsonManagedReference ---> Utilizado para indicar que la propiedad o atributo es la referencia principal de la
+                                    relación, en este caso, "OneToMany"
+
+    @ManyToOne ---> Se utiliza para informar de la relación de una
+                    propiedad con otro objeto (muchos a uno).
+        @JoinColumn(name = "idUsuario") ---> Se utiliza para indicar la propiedad con la que se enlazará o relacionará
+                                            la propiedad con la anotación
+        @JsonBackReference ---> Se utiliza para que la relación que se tiene con otro objeto no cree un ciclo sin fin de
+                                consultas entre un propiedad que llama un objeto y a su vez otro objeto (siendo el primero)

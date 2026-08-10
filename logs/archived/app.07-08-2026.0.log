@@ -1,0 +1,240 @@
+07-08-2026 07:42:19,839-06:00 [restartedMain] INFO  c.e.m.d.MicroserviciosApplication - Starting MicroserviciosApplication using Java 24.0.2 with PID 31264 (C:\Users\hcruiz\Downloads\Borrar\Como potenciar tu talento\JAVA\JAVA\Modulo66\MicroserviciosRest\Microservicios\target\classes started by hcruiz in C:\Users\hcruiz\Downloads\Borrar\Como potenciar tu talento\JAVA\JAVA\Modulo66\MicroserviciosRest\Microservicios)
+07-08-2026 07:42:19,844-06:00 [restartedMain] INFO  c.e.m.d.MicroserviciosApplication - The following 1 profile is active: "dev"
+07-08-2026 07:42:23,236-06:00 [restartedMain] INFO  c.e.m.d.MicroserviciosApplication - Started MicroserviciosApplication in 3.802 seconds (process running for 4.74)
+07-08-2026 11:44:14,911-06:00 [http-nio-8081-exec-3] WARN  c.e.m.d.controller.UserController - Consulta a tabla Usuarios exitosa, sin obtención de resultados
+07-08-2026 11:44:26,883-06:00 [restartedMain] INFO  c.e.m.d.MicroserviciosApplication - Starting MicroserviciosApplication using Java 24.0.2 with PID 31264 (C:\Users\hcruiz\Downloads\Borrar\Como potenciar tu talento\JAVA\JAVA\Modulo66\MicroserviciosRest\Microservicios\target\classes started by hcruiz in C:\Users\hcruiz\Downloads\Borrar\Como potenciar tu talento\JAVA\JAVA\Modulo66\MicroserviciosRest\Microservicios)
+07-08-2026 11:44:26,884-06:00 [restartedMain] INFO  c.e.m.d.MicroserviciosApplication - The following 1 profile is active: "dev"
+07-08-2026 11:44:27,734-06:00 [restartedMain] INFO  c.e.m.d.MicroserviciosApplication - Started MicroserviciosApplication in 0.928 seconds (process running for 14529.216)
+07-08-2026 11:44:29,345-06:00 [restartedMain] INFO  c.e.m.d.MicroserviciosApplication - Starting MicroserviciosApplication using Java 24.0.2 with PID 31264 (C:\Users\hcruiz\Downloads\Borrar\Como potenciar tu talento\JAVA\JAVA\Modulo66\MicroserviciosRest\Microservicios\target\classes started by hcruiz in C:\Users\hcruiz\Downloads\Borrar\Como potenciar tu talento\JAVA\JAVA\Modulo66\MicroserviciosRest\Microservicios)
+07-08-2026 11:44:29,346-06:00 [restartedMain] INFO  c.e.m.d.MicroserviciosApplication - The following 1 profile is active: "dev"
+07-08-2026 11:44:30,850-06:00 [restartedMain] INFO  c.e.m.d.MicroserviciosApplication - Started MicroserviciosApplication in 1.564 seconds (process running for 14532.333)
+07-08-2026 11:46:10,060-06:00 [restartedMain] INFO  c.e.m.d.MicroserviciosApplication - Starting MicroserviciosApplication using Java 24.0.2 with PID 31264 (C:\Users\hcruiz\Downloads\Borrar\Como potenciar tu talento\JAVA\JAVA\Modulo66\MicroserviciosRest\Microservicios\target\classes started by hcruiz in C:\Users\hcruiz\Downloads\Borrar\Como potenciar tu talento\JAVA\JAVA\Modulo66\MicroserviciosRest\Microservicios)
+07-08-2026 11:46:10,061-06:00 [restartedMain] INFO  c.e.m.d.MicroserviciosApplication - The following 1 profile is active: "dev"
+07-08-2026 11:46:10,437-06:00 [restartedMain] INFO  c.e.m.d.MicroserviciosApplication - Started MicroserviciosApplication in 0.395 seconds (process running for 14631.921)
+07-08-2026 11:46:12,029-06:00 [restartedMain] INFO  c.e.m.d.MicroserviciosApplication - Starting MicroserviciosApplication using Java 24.0.2 with PID 31264 (C:\Users\hcruiz\Downloads\Borrar\Como potenciar tu talento\JAVA\JAVA\Modulo66\MicroserviciosRest\Microservicios\target\classes started by hcruiz in C:\Users\hcruiz\Downloads\Borrar\Como potenciar tu talento\JAVA\JAVA\Modulo66\MicroserviciosRest\Microservicios)
+07-08-2026 11:46:12,029-06:00 [restartedMain] INFO  c.e.m.d.MicroserviciosApplication - The following 1 profile is active: "dev"
+07-08-2026 11:46:12,806-06:00 [restartedMain] INFO  c.e.m.d.MicroserviciosApplication - Started MicroserviciosApplication in 0.842 seconds (process running for 14634.289)
+07-08-2026 11:49:02,560-06:00 [restartedMain] INFO  c.e.m.d.MicroserviciosApplication - Starting MicroserviciosApplication using Java 24.0.2 with PID 31264 (C:\Users\hcruiz\Downloads\Borrar\Como potenciar tu talento\JAVA\JAVA\Modulo66\MicroserviciosRest\Microservicios\target\classes started by hcruiz in C:\Users\hcruiz\Downloads\Borrar\Como potenciar tu talento\JAVA\JAVA\Modulo66\MicroserviciosRest\Microservicios)
+07-08-2026 11:49:02,561-06:00 [restartedMain] INFO  c.e.m.d.MicroserviciosApplication - The following 1 profile is active: "dev"
+07-08-2026 11:49:03,307-06:00 [restartedMain] INFO  c.e.m.d.MicroserviciosApplication - Started MicroserviciosApplication in 0.801 seconds (process running for 14804.79)
+07-08-2026 12:05:02,028-06:00 [restartedMain] INFO  c.e.m.d.MicroserviciosApplication - Starting MicroserviciosApplication using Java 24.0.2 with PID 31264 (C:\Users\hcruiz\Downloads\Borrar\Como potenciar tu talento\JAVA\JAVA\Modulo66\MicroserviciosRest\Microservicios\target\classes started by hcruiz in C:\Users\hcruiz\Downloads\Borrar\Como potenciar tu talento\JAVA\JAVA\Modulo66\MicroserviciosRest\Microservicios)
+07-08-2026 12:05:02,028-06:00 [restartedMain] INFO  c.e.m.d.MicroserviciosApplication - The following 1 profile is active: "dev"
+07-08-2026 12:05:02,463-06:00 [restartedMain] INFO  c.e.m.d.MicroserviciosApplication - Started MicroserviciosApplication in 0.46 seconds (process running for 15763.948)
+07-08-2026 12:05:04,002-06:00 [restartedMain] INFO  c.e.m.d.MicroserviciosApplication - Starting MicroserviciosApplication using Java 24.0.2 with PID 31264 (C:\Users\hcruiz\Downloads\Borrar\Como potenciar tu talento\JAVA\JAVA\Modulo66\MicroserviciosRest\Microservicios\target\classes started by hcruiz in C:\Users\hcruiz\Downloads\Borrar\Como potenciar tu talento\JAVA\JAVA\Modulo66\MicroserviciosRest\Microservicios)
+07-08-2026 12:05:04,002-06:00 [restartedMain] INFO  c.e.m.d.MicroserviciosApplication - The following 1 profile is active: "dev"
+07-08-2026 12:05:04,483-06:00 [restartedMain] INFO  c.e.m.d.MicroserviciosApplication - Started MicroserviciosApplication in 0.507 seconds (process running for 15765.967)
+07-08-2026 12:14:20,420-06:00 [restartedMain] INFO  c.e.m.d.MicroserviciosApplication - Starting MicroserviciosApplication using Java 24.0.2 with PID 31264 (C:\Users\hcruiz\Downloads\Borrar\Como potenciar tu talento\JAVA\JAVA\Modulo66\MicroserviciosRest\Microservicios\target\classes started by hcruiz in C:\Users\hcruiz\Downloads\Borrar\Como potenciar tu talento\JAVA\JAVA\Modulo66\MicroserviciosRest\Microservicios)
+07-08-2026 12:14:20,420-06:00 [restartedMain] INFO  c.e.m.d.MicroserviciosApplication - The following 1 profile is active: "dev"
+07-08-2026 12:14:20,911-06:00 [restartedMain] INFO  c.e.m.d.MicroserviciosApplication - Started MicroserviciosApplication in 0.518 seconds (process running for 16322.395)
+07-08-2026 12:14:22,600-06:00 [restartedMain] INFO  c.e.m.d.MicroserviciosApplication - Starting MicroserviciosApplication using Java 24.0.2 with PID 31264 (C:\Users\hcruiz\Downloads\Borrar\Como potenciar tu talento\JAVA\JAVA\Modulo66\MicroserviciosRest\Microservicios\target\classes started by hcruiz in C:\Users\hcruiz\Downloads\Borrar\Como potenciar tu talento\JAVA\JAVA\Modulo66\MicroserviciosRest\Microservicios)
+07-08-2026 12:14:22,601-06:00 [restartedMain] INFO  c.e.m.d.MicroserviciosApplication - The following 1 profile is active: "dev"
+07-08-2026 12:14:23,908-06:00 [restartedMain] INFO  c.e.m.d.MicroserviciosApplication - Started MicroserviciosApplication in 1.38 seconds (process running for 16325.393)
+07-08-2026 12:14:31,008-06:00 [http-nio-8081-exec-1] WARN  c.e.m.d.controller.UserController - Consulta a tabla Usuarios exitosa, sin obtención de resultados
+07-08-2026 12:15:36,366-06:00 [restartedMain] INFO  c.e.m.d.MicroserviciosApplication - Starting MicroserviciosApplication using Java 24.0.2 with PID 31264 (C:\Users\hcruiz\Downloads\Borrar\Como potenciar tu talento\JAVA\JAVA\Modulo66\MicroserviciosRest\Microservicios\target\classes started by hcruiz in C:\Users\hcruiz\Downloads\Borrar\Como potenciar tu talento\JAVA\JAVA\Modulo66\MicroserviciosRest\Microservicios)
+07-08-2026 12:15:36,366-06:00 [restartedMain] INFO  c.e.m.d.MicroserviciosApplication - The following 1 profile is active: "dev"
+07-08-2026 12:15:36,970-06:00 [restartedMain] INFO  c.e.m.d.MicroserviciosApplication - Started MicroserviciosApplication in 0.663 seconds (process running for 16398.455)
+07-08-2026 12:15:38,462-06:00 [restartedMain] INFO  c.e.m.d.MicroserviciosApplication - Starting MicroserviciosApplication using Java 24.0.2 with PID 31264 (C:\Users\hcruiz\Downloads\Borrar\Como potenciar tu talento\JAVA\JAVA\Modulo66\MicroserviciosRest\Microservicios\target\classes started by hcruiz in C:\Users\hcruiz\Downloads\Borrar\Como potenciar tu talento\JAVA\JAVA\Modulo66\MicroserviciosRest\Microservicios)
+07-08-2026 12:15:38,464-06:00 [restartedMain] INFO  c.e.m.d.MicroserviciosApplication - The following 1 profile is active: "dev"
+07-08-2026 12:15:38,850-06:00 [restartedMain] INFO  c.e.m.d.MicroserviciosApplication - Started MicroserviciosApplication in 0.406 seconds (process running for 16400.335)
+07-08-2026 12:15:47,910-06:00 [main] INFO  c.e.m.c.d.r.RestTemplateClient - Obtenido lista de usuarios de http://localhost:8081/Usuarios ...
+07-08-2026 12:15:57,175-06:00 [main] INFO  c.e.m.c.d.r.RestTamplateService - Lista de usuarios obtenida:
+07-08-2026 12:17:35,714-06:00 [restartedMain] INFO  c.e.m.d.MicroserviciosApplication - Starting MicroserviciosApplication using Java 24.0.2 with PID 31264 (C:\Users\hcruiz\Downloads\Borrar\Como potenciar tu talento\JAVA\JAVA\Modulo66\MicroserviciosRest\Microservicios\target\classes started by hcruiz in C:\Users\hcruiz\Downloads\Borrar\Como potenciar tu talento\JAVA\JAVA\Modulo66\MicroserviciosRest\Microservicios)
+07-08-2026 12:17:35,714-06:00 [restartedMain] INFO  c.e.m.d.MicroserviciosApplication - The following 1 profile is active: "dev"
+07-08-2026 12:17:36,154-06:00 [restartedMain] INFO  c.e.m.d.MicroserviciosApplication - Started MicroserviciosApplication in 0.461 seconds (process running for 16517.639)
+07-08-2026 12:17:37,769-06:00 [restartedMain] INFO  c.e.m.d.MicroserviciosApplication - Starting MicroserviciosApplication using Java 24.0.2 with PID 31264 (C:\Users\hcruiz\Downloads\Borrar\Como potenciar tu talento\JAVA\JAVA\Modulo66\MicroserviciosRest\Microservicios\target\classes started by hcruiz in C:\Users\hcruiz\Downloads\Borrar\Como potenciar tu talento\JAVA\JAVA\Modulo66\MicroserviciosRest\Microservicios)
+07-08-2026 12:17:37,769-06:00 [restartedMain] INFO  c.e.m.d.MicroserviciosApplication - The following 1 profile is active: "dev"
+07-08-2026 12:17:38,512-06:00 [restartedMain] INFO  c.e.m.d.MicroserviciosApplication - Started MicroserviciosApplication in 0.773 seconds (process running for 16519.997)
+07-08-2026 12:17:39,184-06:00 [http-nio-8081-exec-1] WARN  c.e.m.d.controller.UserController - Consulta a tabla Usuarios exitosa, sin obtención de resultados
+07-08-2026 12:17:39,217-06:00 [main] INFO  c.e.m.c.d.r.RestTemplateClient - Obtenido lista de usuarios de http://localhost:8081/Usuarios ...
+07-08-2026 12:19:38,270-06:00 [main] INFO  c.e.m.c.d.r.RestTamplateService - Lista de usuarios obtenida:
+07-08-2026 12:26:46,571-06:00 [http-nio-8081-exec-3] WARN  c.e.m.d.controller.UserController - Consulta a tabla Usuarios exitosa, sin obtención de resultados
+07-08-2026 12:26:46,587-06:00 [main] INFO  c.e.m.c.d.r.RestTemplateClient - Obtenido lista de usuarios de http://localhost:8081/Usuarios ...
+07-08-2026 12:56:01,826-06:00 [restartedMain] INFO  c.e.m.d.MicroserviciosApplication - Starting MicroserviciosApplication using Java 24.0.2 with PID 31264 (C:\Users\hcruiz\Downloads\Borrar\Como potenciar tu talento\JAVA\JAVA\Modulo66\MicroserviciosRest\Microservicios\target\classes started by hcruiz in C:\Users\hcruiz\Downloads\Borrar\Como potenciar tu talento\JAVA\JAVA\Modulo66\MicroserviciosRest\Microservicios)
+07-08-2026 12:56:01,826-06:00 [restartedMain] INFO  c.e.m.d.MicroserviciosApplication - The following 1 profile is active: "dev"
+07-08-2026 12:56:02,678-06:00 [restartedMain] INFO  c.e.m.d.MicroserviciosApplication - Started MicroserviciosApplication in 0.947 seconds (process running for 18824.166)
+07-08-2026 12:56:04,250-06:00 [restartedMain] INFO  c.e.m.d.MicroserviciosApplication - Starting MicroserviciosApplication using Java 24.0.2 with PID 31264 (C:\Users\hcruiz\Downloads\Borrar\Como potenciar tu talento\JAVA\JAVA\Modulo66\MicroserviciosRest\Microservicios\target\classes started by hcruiz in C:\Users\hcruiz\Downloads\Borrar\Como potenciar tu talento\JAVA\JAVA\Modulo66\MicroserviciosRest\Microservicios)
+07-08-2026 12:56:04,251-06:00 [restartedMain] INFO  c.e.m.d.MicroserviciosApplication - The following 1 profile is active: "dev"
+07-08-2026 12:56:05,127-06:00 [restartedMain] INFO  c.e.m.d.MicroserviciosApplication - Started MicroserviciosApplication in 0.915 seconds (process running for 18826.615)
+07-08-2026 12:56:06,829-06:00 [restartedMain] INFO  c.e.m.d.MicroserviciosApplication - Starting MicroserviciosApplication using Java 24.0.2 with PID 31264 (C:\Users\hcruiz\Downloads\Borrar\Como potenciar tu talento\JAVA\JAVA\Modulo66\MicroserviciosRest\Microservicios\target\classes started by hcruiz in C:\Users\hcruiz\Downloads\Borrar\Como potenciar tu talento\JAVA\JAVA\Modulo66\MicroserviciosRest\Microservicios)
+07-08-2026 12:56:06,830-06:00 [restartedMain] INFO  c.e.m.d.MicroserviciosApplication - The following 1 profile is active: "dev"
+07-08-2026 12:56:08,182-06:00 [restartedMain] INFO  c.e.m.d.MicroserviciosApplication - Started MicroserviciosApplication in 1.431 seconds (process running for 18829.67)
+07-08-2026 12:56:16,890-06:00 [http-nio-8081-exec-1] WARN  c.e.m.d.controller.UserController - Consulta a tabla Usuarios exitosa, sin obtención de resultados
+07-08-2026 13:06:35,821-06:00 [main] INFO  c.e.m.c.d.r.RestTemplateClient - Obtenido lista de usuarios de http://localhost:8081/Usuarios ...
+07-08-2026 13:06:39,325-06:00 [restartedMain] INFO  c.e.m.d.MicroserviciosApplication - Starting MicroserviciosApplication using Java 24.0.2 with PID 31264 (C:\Users\hcruiz\Downloads\Borrar\Como potenciar tu talento\JAVA\JAVA\Modulo66\MicroserviciosRest\Microservicios\target\classes started by hcruiz in C:\Users\hcruiz\Downloads\Borrar\Como potenciar tu talento\JAVA\JAVA\Modulo66\MicroserviciosRest\Microservicios)
+07-08-2026 13:06:39,326-06:00 [restartedMain] INFO  c.e.m.d.MicroserviciosApplication - The following 1 profile is active: "dev"
+07-08-2026 13:06:39,679-06:00 [restartedMain] INFO  c.e.m.d.MicroserviciosApplication - Started MicroserviciosApplication in 0.371 seconds (process running for 19461.167)
+07-08-2026 13:06:41,184-06:00 [restartedMain] INFO  c.e.m.d.MicroserviciosApplication - Starting MicroserviciosApplication using Java 24.0.2 with PID 31264 (C:\Users\hcruiz\Downloads\Borrar\Como potenciar tu talento\JAVA\JAVA\Modulo66\MicroserviciosRest\Microservicios\target\classes started by hcruiz in C:\Users\hcruiz\Downloads\Borrar\Como potenciar tu talento\JAVA\JAVA\Modulo66\MicroserviciosRest\Microservicios)
+07-08-2026 13:06:41,184-06:00 [restartedMain] INFO  c.e.m.d.MicroserviciosApplication - The following 1 profile is active: "dev"
+07-08-2026 13:06:41,562-06:00 [restartedMain] INFO  c.e.m.d.MicroserviciosApplication - Started MicroserviciosApplication in 0.398 seconds (process running for 19463.051)
+07-08-2026 13:07:39,610-06:00 [restartedMain] INFO  c.e.m.d.MicroserviciosApplication - Starting MicroserviciosApplication using Java 24.0.2 with PID 31264 (C:\Users\hcruiz\Downloads\Borrar\Como potenciar tu talento\JAVA\JAVA\Modulo66\MicroserviciosRest\Microservicios\target\classes started by hcruiz in C:\Users\hcruiz\Downloads\Borrar\Como potenciar tu talento\JAVA\JAVA\Modulo66\MicroserviciosRest\Microservicios)
+07-08-2026 13:07:39,611-06:00 [restartedMain] INFO  c.e.m.d.MicroserviciosApplication - The following 1 profile is active: "dev"
+07-08-2026 13:07:39,966-06:00 [restartedMain] INFO  c.e.m.d.MicroserviciosApplication - Started MicroserviciosApplication in 0.374 seconds (process running for 19521.455)
+07-08-2026 13:07:41,517-06:00 [restartedMain] INFO  c.e.m.d.MicroserviciosApplication - Starting MicroserviciosApplication using Java 24.0.2 with PID 31264 (C:\Users\hcruiz\Downloads\Borrar\Como potenciar tu talento\JAVA\JAVA\Modulo66\MicroserviciosRest\Microservicios\target\classes started by hcruiz in C:\Users\hcruiz\Downloads\Borrar\Como potenciar tu talento\JAVA\JAVA\Modulo66\MicroserviciosRest\Microservicios)
+07-08-2026 13:07:41,518-06:00 [restartedMain] INFO  c.e.m.d.MicroserviciosApplication - The following 1 profile is active: "dev"
+07-08-2026 13:07:42,098-06:00 [restartedMain] INFO  c.e.m.d.MicroserviciosApplication - Started MicroserviciosApplication in 0.607 seconds (process running for 19523.587)
+07-08-2026 13:07:46,558-06:00 [http-nio-8081-exec-1] WARN  c.e.m.d.controller.UserController - Consulta a tabla Usuarios exitosa, sin obtención de resultados
+07-08-2026 13:07:52,444-06:00 [main] INFO  c.e.m.c.d.r.RestTemplateClient - Obtenido lista de usuarios de http://localhost:8081/Usuarios ...
+07-08-2026 13:10:25,304-06:00 [main] INFO  c.e.m.c.d.r.RestTamplateService - Lista de usuarios obtenida:
+07-08-2026 13:11:09,525-06:00 [http-nio-8081-exec-3] WARN  c.e.m.d.controller.UserController - Consulta a tabla Usuarios exitosa, sin obtención de resultados
+07-08-2026 13:11:10,361-06:00 [main] INFO  c.e.m.c.d.r.RestTemplateClient - Obtenido lista de usuarios de http://localhost:8081/Usuarios ...
+07-08-2026 13:11:16,406-06:00 [main] INFO  c.e.m.c.d.r.RestTamplateService - Lista de usuarios obtenida:
+07-08-2026 13:14:11,124-06:00 [restartedMain] INFO  c.e.m.d.MicroserviciosApplication - Starting MicroserviciosApplication using Java 24.0.2 with PID 23860 (C:\Users\hcruiz\Downloads\Borrar\Como potenciar tu talento\JAVA\JAVA\Modulo66\MicroserviciosRest\Microservicios\target\classes started by hcruiz in C:\Users\hcruiz\Downloads\Borrar\Como potenciar tu talento\JAVA\JAVA\Modulo66\MicroserviciosRest\Microservicios)
+07-08-2026 13:14:11,138-06:00 [restartedMain] INFO  c.e.m.d.MicroserviciosApplication - The following 1 profile is active: "dev"
+07-08-2026 13:14:14,729-06:00 [restartedMain] INFO  c.e.m.d.MicroserviciosApplication - Started MicroserviciosApplication in 3.96 seconds (process running for 4.739)
+07-08-2026 13:14:19,727-06:00 [http-nio-8081-exec-1] WARN  c.e.m.d.controller.UserController - Consulta a tabla Usuarios exitosa, sin obtención de resultados
+07-08-2026 13:14:34,306-06:00 [http-nio-8081-exec-3] WARN  c.e.m.d.controller.UserController - Consulta a tabla Usuarios exitosa, sin obtención de resultados
+07-08-2026 13:14:34,321-06:00 [main] INFO  c.e.m.c.d.r.RestTemplateClient - Obtenido lista de usuarios de http://localhost:8081/Usuarios ...
+07-08-2026 13:14:34,407-06:00 [main] INFO  c.e.m.c.d.r.RestTamplateService - Lista de usuarios obtenida:
+07-08-2026 13:24:24,155-06:00 [http-nio-8081-exec-8] WARN  c.e.m.d.controller.UserController - Consulta a tabla Usuarios exitosa, sin obtención de resultados
+07-08-2026 13:24:24,170-06:00 [main] INFO  c.e.m.c.d.r.RestTemplateClient - Obtenido lista de usuarios de http://localhost:8081/Usuarios ...
+07-08-2026 13:24:24,255-06:00 [main] INFO  c.e.m.c.d.r.RestTamplateService - Lista de usuarios obtenida:
+07-08-2026 14:17:21,487-06:00 [restartedMain] INFO  c.e.m.d.MicroserviciosApplication - Starting MicroserviciosApplication using Java 24.0.2 with PID 23860 (C:\Users\hcruiz\Downloads\Borrar\Como potenciar tu talento\JAVA\JAVA\Modulo66\MicroserviciosRest\Microservicios\target\classes started by hcruiz in C:\Users\hcruiz\Downloads\Borrar\Como potenciar tu talento\JAVA\JAVA\Modulo66\MicroserviciosRest\Microservicios)
+07-08-2026 14:17:21,487-06:00 [restartedMain] INFO  c.e.m.d.MicroserviciosApplication - The following 1 profile is active: "dev"
+07-08-2026 14:17:22,088-06:00 [restartedMain] INFO  c.e.m.d.MicroserviciosApplication - Started MicroserviciosApplication in 0.633 seconds (process running for 3792.14)
+07-08-2026 14:17:23,649-06:00 [restartedMain] INFO  c.e.m.d.MicroserviciosApplication - Starting MicroserviciosApplication using Java 24.0.2 with PID 23860 (C:\Users\hcruiz\Downloads\Borrar\Como potenciar tu talento\JAVA\JAVA\Modulo66\MicroserviciosRest\Microservicios\target\classes started by hcruiz in C:\Users\hcruiz\Downloads\Borrar\Como potenciar tu talento\JAVA\JAVA\Modulo66\MicroserviciosRest\Microservicios)
+07-08-2026 14:17:23,649-06:00 [restartedMain] INFO  c.e.m.d.MicroserviciosApplication - The following 1 profile is active: "dev"
+07-08-2026 14:17:24,204-06:00 [restartedMain] INFO  c.e.m.d.MicroserviciosApplication - Started MicroserviciosApplication in 0.581 seconds (process running for 3794.257)
+07-08-2026 14:20:36,051-06:00 [restartedMain] INFO  c.e.m.d.MicroserviciosApplication - Starting MicroserviciosApplication using Java 24.0.2 with PID 23860 (C:\Users\hcruiz\Downloads\Borrar\Como potenciar tu talento\JAVA\JAVA\Modulo66\MicroserviciosRest\Microservicios\target\classes started by hcruiz in C:\Users\hcruiz\Downloads\Borrar\Como potenciar tu talento\JAVA\JAVA\Modulo66\MicroserviciosRest\Microservicios)
+07-08-2026 14:20:36,051-06:00 [restartedMain] INFO  c.e.m.d.MicroserviciosApplication - The following 1 profile is active: "dev"
+07-08-2026 14:20:36,609-06:00 [restartedMain] INFO  c.e.m.d.MicroserviciosApplication - Started MicroserviciosApplication in 0.594 seconds (process running for 3986.69)
+07-08-2026 14:34:31,499-06:00 [restartedMain] INFO  c.e.m.d.MicroserviciosApplication - Starting MicroserviciosApplication using Java 24.0.2 with PID 23860 (C:\Users\hcruiz\Downloads\Borrar\Como potenciar tu talento\JAVA\JAVA\Modulo66\MicroserviciosRest\Microservicios\target\classes started by hcruiz in C:\Users\hcruiz\Downloads\Borrar\Como potenciar tu talento\JAVA\JAVA\Modulo66\MicroserviciosRest\Microservicios)
+07-08-2026 14:34:31,499-06:00 [restartedMain] INFO  c.e.m.d.MicroserviciosApplication - The following 1 profile is active: "dev"
+07-08-2026 14:34:31,918-06:00 [restartedMain] INFO  c.e.m.d.MicroserviciosApplication - Started MicroserviciosApplication in 0.451 seconds (process running for 4821.986)
+07-08-2026 14:34:33,442-06:00 [restartedMain] INFO  c.e.m.d.MicroserviciosApplication - Starting MicroserviciosApplication using Java 24.0.2 with PID 23860 (C:\Users\hcruiz\Downloads\Borrar\Como potenciar tu talento\JAVA\JAVA\Modulo66\MicroserviciosRest\Microservicios\target\classes started by hcruiz in C:\Users\hcruiz\Downloads\Borrar\Como potenciar tu talento\JAVA\JAVA\Modulo66\MicroserviciosRest\Microservicios)
+07-08-2026 14:34:33,442-06:00 [restartedMain] INFO  c.e.m.d.MicroserviciosApplication - The following 1 profile is active: "dev"
+07-08-2026 14:34:33,902-06:00 [restartedMain] INFO  c.e.m.d.MicroserviciosApplication - Started MicroserviciosApplication in 0.485 seconds (process running for 4823.969)
+07-08-2026 14:36:46,330-06:00 [restartedMain] INFO  c.e.m.d.MicroserviciosApplication - Starting MicroserviciosApplication using Java 24.0.2 with PID 23860 (C:\Users\hcruiz\Downloads\Borrar\Como potenciar tu talento\JAVA\JAVA\Modulo66\MicroserviciosRest\Microservicios\target\classes started by hcruiz in C:\Users\hcruiz\Downloads\Borrar\Como potenciar tu talento\JAVA\JAVA\Modulo66\MicroserviciosRest\Microservicios)
+07-08-2026 14:36:46,331-06:00 [restartedMain] INFO  c.e.m.d.MicroserviciosApplication - The following 1 profile is active: "dev"
+07-08-2026 14:36:46,870-06:00 [restartedMain] INFO  c.e.m.d.MicroserviciosApplication - Started MicroserviciosApplication in 0.573 seconds (process running for 4956.937)
+07-08-2026 14:37:01,257-06:00 [restartedMain] INFO  c.e.m.d.MicroserviciosApplication - Starting MicroserviciosApplication using Java 24.0.2 with PID 22128 (C:\Users\hcruiz\Downloads\Borrar\Como potenciar tu talento\JAVA\JAVA\Modulo66\MicroserviciosRest\Microservicios\target\classes started by hcruiz in C:\Users\hcruiz\Downloads\Borrar\Como potenciar tu talento\JAVA\JAVA\Modulo66\MicroserviciosRest\Microservicios)
+07-08-2026 14:37:01,260-06:00 [restartedMain] INFO  c.e.m.d.MicroserviciosApplication - The following 1 profile is active: "dev"
+07-08-2026 14:37:05,023-06:00 [restartedMain] INFO  c.e.m.d.MicroserviciosApplication - Started MicroserviciosApplication in 4.133 seconds (process running for 4.834)
+07-08-2026 14:37:52,529-06:00 [restartedMain] INFO  c.e.m.d.MicroserviciosApplication - Starting MicroserviciosApplication using Java 24.0.2 with PID 10140 (C:\Users\hcruiz\Downloads\Borrar\Como potenciar tu talento\JAVA\JAVA\Modulo66\MicroserviciosRest\Microservicios\target\classes started by hcruiz in C:\Users\hcruiz\Downloads\Borrar\Como potenciar tu talento\JAVA\JAVA\Modulo66\MicroserviciosRest\Microservicios)
+07-08-2026 14:37:52,532-06:00 [restartedMain] INFO  c.e.m.d.MicroserviciosApplication - The following 1 profile is active: "dev"
+07-08-2026 14:37:55,508-06:00 [restartedMain] INFO  c.e.m.d.MicroserviciosApplication - Started MicroserviciosApplication in 3.315 seconds (process running for 4.038)
+07-08-2026 14:39:35,259-06:00 [restartedMain] INFO  c.e.m.d.MicroserviciosApplication - Starting MicroserviciosApplication using Java 24.0.2 with PID 10140 (C:\Users\hcruiz\Downloads\Borrar\Como potenciar tu talento\JAVA\JAVA\Modulo66\MicroserviciosRest\Microservicios\target\classes started by hcruiz in C:\Users\hcruiz\Downloads\Borrar\Como potenciar tu talento\JAVA\JAVA\Modulo66\MicroserviciosRest\Microservicios)
+07-08-2026 14:39:35,259-06:00 [restartedMain] INFO  c.e.m.d.MicroserviciosApplication - The following 1 profile is active: "dev"
+07-08-2026 14:39:35,827-06:00 [restartedMain] INFO  c.e.m.d.MicroserviciosApplication - Started MicroserviciosApplication in 0.607 seconds (process running for 104.356)
+07-08-2026 14:39:37,340-06:00 [restartedMain] INFO  c.e.m.d.MicroserviciosApplication - Starting MicroserviciosApplication using Java 24.0.2 with PID 10140 (C:\Users\hcruiz\Downloads\Borrar\Como potenciar tu talento\JAVA\JAVA\Modulo66\MicroserviciosRest\Microservicios\target\classes started by hcruiz in C:\Users\hcruiz\Downloads\Borrar\Como potenciar tu talento\JAVA\JAVA\Modulo66\MicroserviciosRest\Microservicios)
+07-08-2026 14:39:37,341-06:00 [restartedMain] INFO  c.e.m.d.MicroserviciosApplication - The following 1 profile is active: "dev"
+07-08-2026 14:39:37,706-06:00 [restartedMain] INFO  c.e.m.d.MicroserviciosApplication - Started MicroserviciosApplication in 0.386 seconds (process running for 106.235)
+07-08-2026 14:43:32,542-06:00 [restartedMain] INFO  c.e.m.d.MicroserviciosApplication - Starting MicroserviciosApplication using Java 24.0.2 with PID 9172 (C:\Users\hcruiz\Downloads\Borrar\Como potenciar tu talento\JAVA\JAVA\Modulo66\MicroserviciosRest\Microservicios\target\classes started by hcruiz in C:\Users\hcruiz\Downloads\Borrar\Como potenciar tu talento\JAVA\JAVA\Modulo66\MicroserviciosRest\Microservicios)
+07-08-2026 14:43:32,544-06:00 [restartedMain] INFO  c.e.m.d.MicroserviciosApplication - The following 1 profile is active: "dev"
+07-08-2026 14:43:35,695-06:00 [restartedMain] INFO  c.e.m.d.MicroserviciosApplication - Started MicroserviciosApplication in 3.512 seconds (process running for 4.21)
+07-08-2026 14:44:55,664-06:00 [restartedMain] INFO  c.e.m.d.MicroserviciosApplication - Starting MicroserviciosApplication using Java 24.0.2 with PID 9172 (C:\Users\hcruiz\Downloads\Borrar\Como potenciar tu talento\JAVA\JAVA\Modulo66\MicroserviciosRest\Microservicios\target\classes started by hcruiz in C:\Users\hcruiz\Downloads\Borrar\Como potenciar tu talento\JAVA\JAVA\Modulo66\MicroserviciosRest\Microservicios)
+07-08-2026 14:44:55,664-06:00 [restartedMain] INFO  c.e.m.d.MicroserviciosApplication - The following 1 profile is active: "dev"
+07-08-2026 14:44:56,133-06:00 [restartedMain] INFO  c.e.m.d.MicroserviciosApplication - Started MicroserviciosApplication in 0.492 seconds (process running for 84.646)
+07-08-2026 14:44:57,676-06:00 [restartedMain] INFO  c.e.m.d.MicroserviciosApplication - Starting MicroserviciosApplication using Java 24.0.2 with PID 9172 (C:\Users\hcruiz\Downloads\Borrar\Como potenciar tu talento\JAVA\JAVA\Modulo66\MicroserviciosRest\Microservicios\target\classes started by hcruiz in C:\Users\hcruiz\Downloads\Borrar\Como potenciar tu talento\JAVA\JAVA\Modulo66\MicroserviciosRest\Microservicios)
+07-08-2026 14:44:57,677-06:00 [restartedMain] INFO  c.e.m.d.MicroserviciosApplication - The following 1 profile is active: "dev"
+07-08-2026 14:44:58,186-06:00 [restartedMain] INFO  c.e.m.d.MicroserviciosApplication - Started MicroserviciosApplication in 0.562 seconds (process running for 86.698)
+07-08-2026 15:03:36,275-06:00 [restartedMain] INFO  c.e.m.d.MicroserviciosApplication - Starting MicroserviciosApplication using Java 24.0.2 with PID 9172 (C:\Users\hcruiz\Downloads\Borrar\Como potenciar tu talento\JAVA\JAVA\Modulo66\MicroserviciosRest\Microservicios\target\classes started by hcruiz in C:\Users\hcruiz\Downloads\Borrar\Como potenciar tu talento\JAVA\JAVA\Modulo66\MicroserviciosRest\Microservicios)
+07-08-2026 15:03:36,275-06:00 [restartedMain] INFO  c.e.m.d.MicroserviciosApplication - The following 1 profile is active: "dev"
+07-08-2026 15:03:36,709-06:00 [restartedMain] INFO  c.e.m.d.MicroserviciosApplication - Started MicroserviciosApplication in 0.463 seconds (process running for 1205.166)
+07-08-2026 15:03:38,262-06:00 [restartedMain] INFO  c.e.m.d.MicroserviciosApplication - Starting MicroserviciosApplication using Java 24.0.2 with PID 9172 (C:\Users\hcruiz\Downloads\Borrar\Como potenciar tu talento\JAVA\JAVA\Modulo66\MicroserviciosRest\Microservicios\target\classes started by hcruiz in C:\Users\hcruiz\Downloads\Borrar\Como potenciar tu talento\JAVA\JAVA\Modulo66\MicroserviciosRest\Microservicios)
+07-08-2026 15:03:38,263-06:00 [restartedMain] INFO  c.e.m.d.MicroserviciosApplication - The following 1 profile is active: "dev"
+07-08-2026 15:03:38,881-06:00 [restartedMain] INFO  c.e.m.d.MicroserviciosApplication - Started MicroserviciosApplication in 0.66 seconds (process running for 1207.338)
+07-08-2026 15:03:40,142-06:00 [http-nio-8081-exec-2] WARN  c.e.m.d.controller.UserController - Consulta a tabla Usuarios exitosa, sin obtención de resultados
+07-08-2026 15:03:40,238-06:00 [main] INFO  c.e.m.c.d.r.RestTemplateClient - Obtenido lista de usuarios de http://localhost:8081/Usuarios ...
+07-08-2026 15:03:40,322-06:00 [main] INFO  c.e.m.c.d.r.RestTamplateService - Lista de usuarios obtenida:
+07-08-2026 15:04:03,069-06:00 [http-nio-8081-exec-3] WARN  c.e.m.d.controller.UserController - Consulta a tabla Usuarios exitosa, sin obtención de resultados
+07-08-2026 15:04:03,084-06:00 [main] INFO  c.e.m.c.d.r.RestTemplateClient - Obtenido lista de usuarios de http://localhost:8081/Usuarios ...
+07-08-2026 15:04:03,165-06:00 [main] INFO  c.e.m.c.d.r.RestTamplateService - Lista de usuarios obtenida:
+07-08-2026 15:05:42,580-06:00 [restartedMain] INFO  c.e.m.d.MicroserviciosApplication - Starting MicroserviciosApplication using Java 24.0.2 with PID 9172 (C:\Users\hcruiz\Downloads\Borrar\Como potenciar tu talento\JAVA\JAVA\Modulo66\MicroserviciosRest\Microservicios\target\classes started by hcruiz in C:\Users\hcruiz\Downloads\Borrar\Como potenciar tu talento\JAVA\JAVA\Modulo66\MicroserviciosRest\Microservicios)
+07-08-2026 15:05:42,580-06:00 [restartedMain] INFO  c.e.m.d.MicroserviciosApplication - The following 1 profile is active: "dev"
+07-08-2026 15:05:42,996-06:00 [restartedMain] INFO  c.e.m.d.MicroserviciosApplication - Started MicroserviciosApplication in 0.442 seconds (process running for 1331.432)
+07-08-2026 15:05:44,505-06:00 [restartedMain] INFO  c.e.m.d.MicroserviciosApplication - Starting MicroserviciosApplication using Java 24.0.2 with PID 9172 (C:\Users\hcruiz\Downloads\Borrar\Como potenciar tu talento\JAVA\JAVA\Modulo66\MicroserviciosRest\Microservicios\target\classes started by hcruiz in C:\Users\hcruiz\Downloads\Borrar\Como potenciar tu talento\JAVA\JAVA\Modulo66\MicroserviciosRest\Microservicios)
+07-08-2026 15:05:44,507-06:00 [restartedMain] INFO  c.e.m.d.MicroserviciosApplication - The following 1 profile is active: "dev"
+07-08-2026 15:05:44,972-06:00 [restartedMain] INFO  c.e.m.d.MicroserviciosApplication - Started MicroserviciosApplication in 0.489 seconds (process running for 1333.407)
+07-08-2026 15:05:45,979-06:00 [http-nio-8081-exec-1] INFO  c.e.m.d.controller.UserController - Buscando USUARIO: Usuario(idUser=1, name=Héctor Castillo, age=32, phones=[])
+07-08-2026 15:05:46,008-06:00 [main] INFO  c.e.m.c.d.r.RestTemplateClient - Obtenido usuario con ID: 1 ...
+07-08-2026 15:05:46,092-06:00 [main] INFO  c.e.m.c.d.r.RestTamplateService - Usuario(idUser=1, name=Héctor Castillo, age=32, phones=[])
+07-08-2026 15:07:46,531-06:00 [http-nio-8081-exec-3] INFO  c.e.m.dataBase.services.UserService - Creación exitosa Usuario(idUser=2, name=Ruperto, age=55, phones=[])
+07-08-2026 15:07:46,532-06:00 [http-nio-8081-exec-3] INFO  c.e.m.d.controller.UserController - Creando usuario Usuario(idUser=2, name=Ruperto, age=55, phones=[]) ...
+07-08-2026 15:07:46,541-06:00 [main] ERROR c.e.m.c.d.r.RestTemplateClient - Error al crear usuario Usuario(idUser=0, name=Ruperto, age=55, phones=[])
+07-08-2026 15:07:46,545-06:00 [main] INFO  c.e.m.c.d.r.RestTamplateService - Usuario creado: Usuario(idUser=0, name=Ruperto, age=55, phones=[])
+07-08-2026 15:09:15,709-06:00 [http-nio-8081-exec-5] WARN  c.e.m.d.controller.UserController - Consulta a tabla Usuarios exitosa, sin obtención de resultados
+07-08-2026 15:09:15,722-06:00 [main] INFO  c.e.m.c.d.r.RestTemplateClient - Obtenido lista de usuarios de http://localhost:8081/Usuarios ...
+07-08-2026 15:09:15,801-06:00 [main] INFO  c.e.m.c.d.r.RestTamplateService - Lista de usuarios obtenida:
+07-08-2026 15:10:47,355-06:00 [restartedMain] INFO  c.e.m.d.MicroserviciosApplication - Starting MicroserviciosApplication using Java 24.0.2 with PID 9172 (C:\Users\hcruiz\Downloads\Borrar\Como potenciar tu talento\JAVA\JAVA\Modulo66\MicroserviciosRest\Microservicios\target\classes started by hcruiz in C:\Users\hcruiz\Downloads\Borrar\Como potenciar tu talento\JAVA\JAVA\Modulo66\MicroserviciosRest\Microservicios)
+07-08-2026 15:10:47,355-06:00 [restartedMain] INFO  c.e.m.d.MicroserviciosApplication - The following 1 profile is active: "dev"
+07-08-2026 15:10:47,900-06:00 [restartedMain] INFO  c.e.m.d.MicroserviciosApplication - Started MicroserviciosApplication in 0.571 seconds (process running for 1636.335)
+07-08-2026 15:10:49,453-06:00 [restartedMain] INFO  c.e.m.d.MicroserviciosApplication - Starting MicroserviciosApplication using Java 24.0.2 with PID 9172 (C:\Users\hcruiz\Downloads\Borrar\Como potenciar tu talento\JAVA\JAVA\Modulo66\MicroserviciosRest\Microservicios\target\classes started by hcruiz in C:\Users\hcruiz\Downloads\Borrar\Como potenciar tu talento\JAVA\JAVA\Modulo66\MicroserviciosRest\Microservicios)
+07-08-2026 15:10:49,454-06:00 [restartedMain] INFO  c.e.m.d.MicroserviciosApplication - The following 1 profile is active: "dev"
+07-08-2026 15:10:50,089-06:00 [restartedMain] INFO  c.e.m.d.MicroserviciosApplication - Started MicroserviciosApplication in 0.666 seconds (process running for 1638.524)
+07-08-2026 15:10:50,957-06:00 [http-nio-8081-exec-1] INFO  c.e.m.d.controller.UserController - Actualizando usuario...
+07-08-2026 15:10:50,972-06:00 [main] WARN  c.e.m.c.d.r.RestTemplateClient - Actualizando usuario con ID: 2 ...
+07-08-2026 15:10:50,976-06:00 [main] INFO  c.e.m.c.d.r.RestTamplateService - Usuario con ID: 2 actualizado a Usuario(idUser=0, name=Ruperto, age=35, phones=[])
+07-08-2026 15:11:33,734-06:00 [http-nio-8081-exec-8] ERROR o.a.c.c.C.[.[.[.[dispatcherServlet] - Servlet.service() for servlet [dispatcherServlet] in context with path [] threw exception [Request processing failed: org.springframework.dao.InvalidDataAccessApiUsageException: The given id must not be null] with root cause
+java.lang.IllegalArgumentException: The given id must not be null
+	at org.springframework.util.Assert.notNull(Assert.java:182)
+	at org.springframework.data.jpa.repository.support.SimpleJpaRepository.findById(SimpleJpaRepository.java:330)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:359)
+	at org.springframework.data.repository.core.support.RepositoryMethodInvoker$RepositoryFragmentMethodInvoker.lambda$new$0(RepositoryMethodInvoker.java:278)
+	at org.springframework.data.repository.core.support.RepositoryMethodInvoker.doInvoke(RepositoryMethodInvoker.java:169)
+	at org.springframework.data.repository.core.support.RepositoryMethodInvoker.invoke(RepositoryMethodInvoker.java:158)
+	at org.springframework.data.repository.core.support.RepositoryComposition$RepositoryFragments.invoke(RepositoryComposition.java:545)
+	at org.springframework.data.repository.core.support.RepositoryComposition.invoke(RepositoryComposition.java:290)
+	at org.springframework.data.repository.core.support.RepositoryFactorySupport$ImplementationMethodExecutionInterceptor.invoke(RepositoryFactorySupport.java:690)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:179)
+	at org.springframework.data.repository.core.support.QueryExecutorMethodInterceptor.doInvoke(QueryExecutorMethodInterceptor.java:171)
+	at org.springframework.data.repository.core.support.QueryExecutorMethodInterceptor.invoke(QueryExecutorMethodInterceptor.java:146)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:179)
+	at org.springframework.data.projection.DefaultMethodInvokingMethodInterceptor.invoke(DefaultMethodInvokingMethodInterceptor.java:69)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:179)
+	at org.springframework.transaction.interceptor.TransactionInterceptor$1.proceedWithInvocation(TransactionInterceptor.java:133)
+	at org.springframework.transaction.interceptor.TransactionAspectSupport.invokeWithinTransaction(TransactionAspectSupport.java:371)
+	at org.springframework.transaction.interceptor.TransactionInterceptor.invoke(TransactionInterceptor.java:130)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:179)
+	at org.springframework.dao.support.PersistenceExceptionTranslationInterceptor.invoke(PersistenceExceptionTranslationInterceptor.java:135)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:179)
+	at org.springframework.data.jpa.repository.support.CrudMethodMetadataPostProcessor$CrudMethodMetadataPopulatingMethodInterceptor.invoke(CrudMethodMetadataPostProcessor.java:166)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:179)
+	at org.springframework.aop.framework.JdkDynamicAopProxy.invoke(JdkDynamicAopProxy.java:222)
+	at jdk.proxy12/jdk.proxy12.$Proxy170.findById(Unknown Source)
+	at com.ebac.microservicios.dataBase.services.UserService.getUserByID(UserService.java:32)
+	at com.ebac.microservicios.dataBase.controller.UserController.deleteUserById(UserController.java:69)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:252)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:184)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:117)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:934)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:853)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:86)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:963)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:866)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1000)
+	at org.springframework.web.servlet.FrameworkServlet.doDelete(FrameworkServlet.java:925)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:651)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:874)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:710)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:128)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:199)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:77)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:492)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:341)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:397)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:1272)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1801)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:946)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:480)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:57)
+	at java.base/java.lang.Thread.run(Thread.java:1447)

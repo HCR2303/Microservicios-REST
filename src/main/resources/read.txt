@@ -1,0 +1,15 @@
+Regularmente es suficiente con agregar un archivo "application.properties", sin embargo,
+este es el archivo que se estructura por Default al iniciar desde IntelliJ, con lo que el
+manejo de perfiles de Maven pierde sentido.
+
+La configuración de perfiles de Maven se realiza desde el archivo "pom.xml" donde se especifican
+los nombres de los perfiles de tal manera que se crean archivos con nomenclatura:
+
+                application-{--nombre de perfil--}.properties
+
+Al contar con distintas configuraciones de inicio (útil para generar conexiones a distintas DB),
+el primer archivo de propiedades ("application.properties" sin nombre) es el que dicta que perfil
+es el establecido por default.
+
+El archivo logback.xml es el esquema que dicta cuáles, dónde, cómo y hacia donde se dirigirán los
+LOGS (establecidos gracias a la anotación @Slf4j de librería LOGBACK) declarados en la aplicación.

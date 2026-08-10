@@ -1,0 +1,2 @@
+Esta sección es la simulación de una exposición de servicios API o DB que contendrá la imformación a consultar
+por la sección de "CLIENT"

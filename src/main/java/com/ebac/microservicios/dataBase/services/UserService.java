@@ -3,12 +3,14 @@ package com.ebac.microservicios.dataBase.services;
 import com.ebac.microservicios.dataBase.dto.Phone;
 import com.ebac.microservicios.dataBase.dto.Usuario;
 import com.ebac.microservicios.dataBase.repository.UserRepository;
+import lombok.extern.slf4j.Slf4j;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 
 import java.util.List;
 import java.util.Optional;
 
+@Slf4j
 @Service
 public class UserService {
 
@@ -18,8 +20,10 @@ public class UserService {
     public Usuario createUser (Usuario usuario) {
         try {
             userRepository.save(usuario);
+            log.info("Creación exitosa {}",usuario);
             return usuario;
         } catch (Exception e) {
+            log.error("Posible error con el servidor {}",e.getMessage());
             throw new RuntimeException(e);
         }
     }

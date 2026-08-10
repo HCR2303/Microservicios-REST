@@ -1,0 +1,9 @@
+Un servicio normalmente expone sus datos en un formato establecido por lo que la creación
+de objetos JAVA como CLIENTES es crear mapeadores de objetos, llamémosle APIs, (como vengan de la exposición)
+hacia objetos JAVA. teniendo un control y manejo de los mismos a nuestro modo de programación.
+
+Note que deben crearse las clases de acuerdo con la respuesta obtenida por el servicio (DB o API) además las clases
+envoltorias (ResponseEntity y ResponseWrapper) no pertenecen lombock sino que son clases donde el manejo de la respuesta depende de las necesidades del
+cliente.
+
+Entre las formas de mapear un objeto obtenido de un servicio existen mediante REST, SOAP y FEIGN
