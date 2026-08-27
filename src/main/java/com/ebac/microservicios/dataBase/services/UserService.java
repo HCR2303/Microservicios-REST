@@ -20,7 +20,7 @@ public class UserService {
     public Usuario createUser (Usuario usuario) {
         try {
             userRepository.save(usuario);
-            log.info("Creación exitosa {}",usuario);
+            log.info("Creación exitosa {}",usuario.getName().toUpperCase());
             return usuario;
         } catch (Exception e) {
             log.error("Posible error con el servidor {}",e.getMessage());

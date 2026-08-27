@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="es"
+      xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tarjeta de Presentación de Usuario</title>
+</head>
+<body>
+
+<div th:fragment="profileUserCard" id="tarjeta-usuario-container">
+
+
+    <style>
+        /* Reglas base aplicadas únicamente al contenedor principal, reemplazando al 'body' */
+        #tarjeta-usuario-container {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f4f7f6;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 40px 20px; /* Espaciado adaptable en lugar de una altura fija */
+            box-sizing: border-box;
+        }
+
+        #tarjeta-usuario-container .profile-card {
+            background-color: #ffffff;
+            width: 350px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            padding: 20px;
+            box-sizing: border-box;
+        }
+
+        #tarjeta-usuario-container .profile-header {
+            text-align: center;
+            border-bottom: 1px solid #eeeeee;
+            padding-bottom: 15px;
+            margin-bottom: 15px;
+        }
+
+        #tarjeta-usuario-container .profile-name {
+            font-size: 1.5em;
+            color: #333333;
+            margin: 0 0 5px 0;
+        }
+
+        #tarjeta-usuario-container .profile-role {
+            font-size: 0.9em;
+            color: #777777;
+            margin: 0;
+        }
+
+        #tarjeta-usuario-container .btn {
+            background-color: #0056b3;
+            color: #ffffff;
+            border: none;
+            padding: 8px 12px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 0.9em;
+            transition: background-color 0.3s;
+            margin-top: 10px;
+            width: 100%;
+        }
+
+        #tarjeta-usuario-container .btn:hover {
+            background-color: #004494;
+        }
+
+        #tarjeta-usuario-container .btn-secondary {
+            background-color: #6c757d;
+        }
+
+        #tarjeta-usuario-container .btn-secondary:hover {
+            background-color: #5a6268;
+        }
+
+        #tarjeta-usuario-container .phone-section h3 {
+            font-size: 1.1em;
+            color: #333333;
+            margin-bottom: 10px;
+        }
+
+        #tarjeta-usuario-container .phone-list {
+            list-style-type: none;
+            padding: 0;
+            margin: 0 0 15px 0;
+        }
+
+        #tarjeta-usuario-container .phone-list li {
+            background-color: #f9f9f9;
+            border: 1px solid #e0e0e0;
+            padding: 10px;
+            border-radius: 5px;
+            margin-bottom: 8px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 0.95em;
+        }
+    </style>
+
+    <!-- =========================================
+         Estructura HTML: Contenido del Componente
+         ========================================= -->
+    <!-- Paso 1: Reubicar y corregir la declaración th:object.
+         Se añade la sintaxis de variable ${...} y se coloca en el contenedor principal
+         para que su alcance cubra tanto el encabezado como la tabla de teléfonos. -->
+    <div class="profile-card" th:object="${userFound}">
+
+        <!-- Al mover th:object al padre, este div ya no lo necesita -->
+        <div class="profile-header">
+            <!-- Paso 2: El asterisco *{...} ahora evalúa correctamente sobre ${userFound} -->
+            <h2 th:text="*{name}" class="profile-name" id="userName">nombre</h2>
+            <p class="profile-role" id="userRole">
+                <span>Edad: </span>
+                <span th:text="*{age}"></span>
+                <span> años </span>
+            </p>
+            <button class="btn btn-secondary btn-editar" th:data-idusuario="*{idUser}">Editar Usuario</button>
+        </div>
+
+        <div class="phone-section">
+            <h3>Lista de Teléfonos</h3>
+            <table class="tabla-profesional">
+
+                <thead>
+                <tr>
+                    <th>Tipo</th>
+                    <th>Lada</th>
+                    <th>Número</th>
+                </tr>
+                </thead>
+
+                <!-- Cuerpo de datos -->
+                <tbody>
+                <!-- Paso 3: *{phones} funciona aquí porque seguimos dentro del div con th:object -->
+                <tr th:each="phone : *{phones}">
+                    <!-- Paso 4: Cambiar el asterisco (*) por el signo de dólar ($).
+                         La variable 'phone' es una variable local creada por el ciclo th:each,
+                         no una propiedad directa de userFound, por lo que debe llamarse con ${...} -->
+                    <td th:text="${phone.kindPhone}"></td>
+                    <td th:text="${phone.ladaPhone}"></td>
+                    <td th:text="${phone.number}"></td>
+                </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+    </div>
+
+</div>
+</body>
+</html>

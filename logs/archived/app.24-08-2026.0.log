@@ -1,0 +1,91 @@
+24-08-2026 16:08:33,216-06:00 [http-nio-8081-exec-2] INFO  c.e.m.d.c.UserAccessController - Buscando USUARIO: HCR
+24-08-2026 16:08:33,283-06:00 [http-nio-8082-exec-6] INFO  c.e.m.r.c.d.feign.FeignServiceAccess - Acceso autorizado
+24-08-2026 16:08:33,283-06:00 [http-nio-8082-exec-6] INFO  c.e.m.r.controller.LoginController - Inicio de sesión exitoso
+24-08-2026 16:08:33,295-06:00 [http-nio-8082-exec-7] INFO  c.e.m.r.controller.IndexController - Inicio de sesión con perfil de HCR
+24-08-2026 16:08:35,641-06:00 [http-nio-8082-exec-9] INFO  c.e.m.r.controller.IndexController - Obteniendo directorio
+24-08-2026 16:08:35,642-06:00 [http-nio-8082-exec-9] INFO  c.e.m.r.c.dto.feign.FeinServiceUser - Buscando lista de usuarios...
+24-08-2026 16:08:35,680-06:00 [http-nio-8081-exec-4] WARN  c.e.m.d.controller.UserController - Consulta a tabla Usuarios exitosa, sin obtención de resultados
+24-08-2026 16:08:35,685-06:00 [http-nio-8082-exec-9] INFO  c.e.m.r.c.dto.feign.FeinServiceUser - Usuario(idUser=1, name=Pancracio2, age=12, phones=[])
+24-08-2026 16:08:35,685-06:00 [http-nio-8082-exec-9] INFO  c.e.m.r.c.dto.feign.FeinServiceUser - Usuario(idUser=2, name=Toribio, age=18, phones=[])
+24-08-2026 16:08:35,689-06:00 [http-nio-8081-exec-7] WARN  c.e.m.d.controller.UserController - Consulta a tabla Usuarios exitosa, sin obtención de resultados
+24-08-2026 16:08:35,695-06:00 [http-nio-8082-exec-9] INFO  c.e.m.r.controller.IndexController - Se consiguió 
+24-08-2026 16:28:35,451-06:00 [restartedMain] INFO  com.ebac.microservicios.StartApp - Starting StartApp using Java 24.0.2 with PID 13692 (C:\Users\hcruiz\Downloads\Borrar\Como potenciar tu talento\JAVA\JAVA\Modulo66\MicroserviciosRest\Microservicios\target\classes started by hcruiz in C:\Users\hcruiz\Downloads\Borrar\Como potenciar tu talento\JAVA\JAVA\Modulo66\MicroserviciosRest\Microservicios)
+24-08-2026 16:28:35,454-06:00 [restartedMain] INFO  com.ebac.microservicios.StartApp - The following 1 profile is active: "dev"
+24-08-2026 16:28:40,597-06:00 [restartedMain] INFO  com.ebac.microservicios.StartApp - Started StartApp in 5.682 seconds (process running for 13.703)
+24-08-2026 16:28:40,615-06:00 [restartedMain] INFO  com.ebac.microservicios.StartApp - Starting StartApp using Java 24.0.2 with PID 13692 (C:\Users\hcruiz\Downloads\Borrar\Como potenciar tu talento\JAVA\JAVA\Modulo66\MicroserviciosRest\Microservicios\target\classes started by hcruiz in C:\Users\hcruiz\Downloads\Borrar\Como potenciar tu talento\JAVA\JAVA\Modulo66\MicroserviciosRest\Microservicios)
+24-08-2026 16:28:40,615-06:00 [restartedMain] INFO  com.ebac.microservicios.StartApp - The following 1 profile is active: "dev"
+24-08-2026 16:28:40,941-06:00 [restartedMain] INFO  com.ebac.microservicios.StartApp - Started StartApp in 0.34 seconds (process running for 14.047)
+24-08-2026 16:28:53,005-06:00 [http-nio-8081-exec-1] INFO  c.e.m.d.c.UserAccessController - Buscando USUARIO: HCR
+24-08-2026 16:28:53,218-06:00 [http-nio-8082-exec-2] INFO  c.e.m.r.c.d.feign.FeignServiceAccess - Contraseña incorrecta. Verifique su contraseña
+24-08-2026 16:28:53,218-06:00 [http-nio-8082-exec-2] WARN  c.e.m.r.controller.LoginController - Intento de acceso de Usuario sin privilegios
+24-08-2026 16:28:53,218-06:00 [http-nio-8082-exec-2] INFO  c.e.m.r.c.d.feign.FeignServiceAccess - Buscando usuario con UserName: HCR ...
+24-08-2026 16:28:53,222-06:00 [http-nio-8081-exec-4] INFO  c.e.m.d.c.UserAccessController - Buscando USUARIO: HCR
+24-08-2026 16:28:53,227-06:00 [http-nio-8082-exec-2] INFO  c.e.m.r.c.d.feign.FeignServiceAccess - Usuario encontrado: UserAccess(idAccess=2, username=HCR, password=ajua)
+24-08-2026 16:28:57,214-06:00 [http-nio-8081-exec-3] INFO  c.e.m.d.c.UserAccessController - Buscando USUARIO: HCR
+24-08-2026 16:28:57,217-06:00 [http-nio-8082-exec-3] INFO  c.e.m.r.c.d.feign.FeignServiceAccess - Acceso autorizado
+24-08-2026 16:28:57,218-06:00 [http-nio-8082-exec-3] INFO  c.e.m.r.controller.LoginController - Inicio de sesión exitoso
+24-08-2026 16:28:57,245-06:00 [http-nio-8082-exec-4] INFO  c.e.m.r.controller.IndexController - Inicio de sesión con perfil de HCR
+24-08-2026 16:28:58,811-06:00 [http-nio-8082-exec-5] INFO  c.e.m.r.controller.IndexController - Obteniendo directorio
+24-08-2026 16:28:58,812-06:00 [http-nio-8082-exec-5] INFO  c.e.m.r.c.dto.feign.FeinServiceUser - Buscando lista de usuarios...
+24-08-2026 16:28:58,856-06:00 [http-nio-8081-exec-9] WARN  c.e.m.d.controller.UserController - Consulta a tabla Usuarios exitosa, sin obtención de resultados
+24-08-2026 16:28:58,880-06:00 [http-nio-8082-exec-5] INFO  c.e.m.r.c.dto.feign.FeinServiceUser - Usuario(idUser=1, name=Pancracio2, age=12, phones=[])
+24-08-2026 16:28:58,880-06:00 [http-nio-8082-exec-5] INFO  c.e.m.r.c.dto.feign.FeinServiceUser - Usuario(idUser=2, name=Toribio, age=18, phones=[])
+24-08-2026 16:28:58,884-06:00 [http-nio-8081-exec-5] WARN  c.e.m.d.controller.UserController - Consulta a tabla Usuarios exitosa, sin obtención de resultados
+24-08-2026 16:28:58,887-06:00 [http-nio-8082-exec-5] INFO  c.e.m.r.controller.IndexController - Se consiguió 
+24-08-2026 16:30:29,987-06:00 [restartedMain] INFO  com.ebac.microservicios.StartApp - Starting StartApp using Java 24.0.2 with PID 36360 (C:\Users\hcruiz\Downloads\Borrar\Como potenciar tu talento\JAVA\JAVA\Modulo66\MicroserviciosRest\Microservicios\target\classes started by hcruiz in C:\Users\hcruiz\Downloads\Borrar\Como potenciar tu talento\JAVA\JAVA\Modulo66\MicroserviciosRest\Microservicios)
+24-08-2026 16:30:29,990-06:00 [restartedMain] INFO  com.ebac.microservicios.StartApp - The following 1 profile is active: "dev"
+24-08-2026 16:30:34,081-06:00 [restartedMain] INFO  com.ebac.microservicios.StartApp - Started StartApp in 4.589 seconds (process running for 5.572)
+24-08-2026 16:30:34,102-06:00 [restartedMain] INFO  com.ebac.microservicios.StartApp - Starting StartApp using Java 24.0.2 with PID 36360 (C:\Users\hcruiz\Downloads\Borrar\Como potenciar tu talento\JAVA\JAVA\Modulo66\MicroserviciosRest\Microservicios\target\classes started by hcruiz in C:\Users\hcruiz\Downloads\Borrar\Como potenciar tu talento\JAVA\JAVA\Modulo66\MicroserviciosRest\Microservicios)
+24-08-2026 16:30:34,102-06:00 [restartedMain] INFO  com.ebac.microservicios.StartApp - The following 1 profile is active: "dev"
+24-08-2026 16:30:34,565-06:00 [restartedMain] INFO  com.ebac.microservicios.StartApp - Started StartApp in 0.48 seconds (process running for 6.055)
+24-08-2026 16:31:03,426-06:00 [http-nio-8081-exec-1] INFO  c.e.m.d.c.UserAccessController - Buscando USUARIO: HCR
+24-08-2026 16:31:03,638-06:00 [http-nio-8082-exec-4] INFO  c.e.m.r.c.d.feign.FeignServiceAccess - Acceso autorizado
+24-08-2026 16:31:03,638-06:00 [http-nio-8082-exec-4] INFO  c.e.m.r.controller.LoginController - Inicio de sesión exitoso
+24-08-2026 16:31:03,668-06:00 [http-nio-8082-exec-2] INFO  c.e.m.r.controller.IndexController - Inicio de sesión con perfil de HCR
+24-08-2026 16:31:05,188-06:00 [http-nio-8082-exec-3] INFO  c.e.m.r.controller.IndexController - Obteniendo directorio
+24-08-2026 16:31:05,188-06:00 [http-nio-8082-exec-3] INFO  c.e.m.r.c.dto.feign.FeinServiceUser - Buscando lista de usuarios...
+24-08-2026 16:31:05,237-06:00 [http-nio-8081-exec-2] WARN  c.e.m.d.controller.UserController - Consulta a tabla Usuarios exitosa, sin obtención de resultados
+24-08-2026 16:31:05,273-06:00 [http-nio-8082-exec-3] INFO  c.e.m.r.c.dto.feign.FeinServiceUser - Usuario(idUser=1, name=Pancracio2, age=12, phones=[])
+24-08-2026 16:31:05,273-06:00 [http-nio-8082-exec-3] INFO  c.e.m.r.c.dto.feign.FeinServiceUser - Usuario(idUser=2, name=Toribio, age=18, phones=[])
+24-08-2026 16:31:05,277-06:00 [http-nio-8081-exec-4] WARN  c.e.m.d.controller.UserController - Consulta a tabla Usuarios exitosa, sin obtención de resultados
+24-08-2026 16:31:05,281-06:00 [http-nio-8082-exec-3] INFO  c.e.m.r.controller.IndexController - Se consiguió 
+24-08-2026 17:29:22,166-06:00 [restartedMain] INFO  com.ebac.microservicios.StartApp - Starting StartApp using Java 24.0.2 with PID 1988 (C:\Users\hcruiz\Downloads\Borrar\Como potenciar tu talento\JAVA\JAVA\Modulo66\MicroserviciosRest\Microservicios\target\classes started by hcruiz in C:\Users\hcruiz\Downloads\Borrar\Como potenciar tu talento\JAVA\JAVA\Modulo66\MicroserviciosRest\Microservicios)
+24-08-2026 17:29:22,169-06:00 [restartedMain] INFO  com.ebac.microservicios.StartApp - The following 1 profile is active: "dev"
+24-08-2026 17:29:25,562-06:00 [restartedMain] INFO  com.ebac.microservicios.StartApp - Started StartApp in 3.738 seconds (process running for 4.644)
+24-08-2026 17:29:25,584-06:00 [restartedMain] INFO  com.ebac.microservicios.StartApp - Starting StartApp using Java 24.0.2 with PID 1988 (C:\Users\hcruiz\Downloads\Borrar\Como potenciar tu talento\JAVA\JAVA\Modulo66\MicroserviciosRest\Microservicios\target\classes started by hcruiz in C:\Users\hcruiz\Downloads\Borrar\Como potenciar tu talento\JAVA\JAVA\Modulo66\MicroserviciosRest\Microservicios)
+24-08-2026 17:29:25,585-06:00 [restartedMain] INFO  com.ebac.microservicios.StartApp - The following 1 profile is active: "dev"
+24-08-2026 17:29:25,936-06:00 [restartedMain] INFO  com.ebac.microservicios.StartApp - Started StartApp in 0.37 seconds (process running for 5.018)
+24-08-2026 17:30:15,117-06:00 [http-nio-8081-exec-1] INFO  c.e.m.d.c.UserAccessController - Buscando USUARIO: HCR
+24-08-2026 17:30:15,338-06:00 [http-nio-8082-exec-3] INFO  c.e.m.r.c.d.feign.FeignServiceAccess - Acceso autorizado
+24-08-2026 17:30:15,338-06:00 [http-nio-8082-exec-3] INFO  c.e.m.r.controller.LoginController - Inicio de sesión exitoso
+24-08-2026 17:30:15,378-06:00 [http-nio-8082-exec-4] INFO  c.e.m.r.controller.IndexController - Inicio de sesión con perfil de HCR
+24-08-2026 17:30:17,200-06:00 [http-nio-8082-exec-10] INFO  c.e.m.r.controller.IndexController - Obteniendo directorio
+24-08-2026 17:30:17,201-06:00 [http-nio-8082-exec-10] INFO  c.e.m.r.c.dto.feign.FeinServiceUser - Buscando lista de usuarios...
+24-08-2026 17:30:17,264-06:00 [http-nio-8081-exec-5] WARN  c.e.m.d.controller.UserController - Consulta a tabla Usuarios exitosa, sin obtención de resultados
+24-08-2026 17:30:17,297-06:00 [http-nio-8082-exec-10] INFO  c.e.m.r.c.dto.feign.FeinServiceUser - Usuario(idUser=1, name=Pancracio2, age=12, phones=[])
+24-08-2026 17:30:17,297-06:00 [http-nio-8082-exec-10] INFO  c.e.m.r.c.dto.feign.FeinServiceUser - Usuario(idUser=2, name=Toribio, age=18, phones=[])
+24-08-2026 17:30:17,305-06:00 [http-nio-8081-exec-2] WARN  c.e.m.d.controller.UserController - Consulta a tabla Usuarios exitosa, sin obtención de resultados
+24-08-2026 17:30:17,313-06:00 [http-nio-8082-exec-10] INFO  c.e.m.r.controller.IndexController - Se consiguió 
+24-08-2026 17:31:28,883-06:00 [restartedMain] INFO  com.ebac.microservicios.StartApp - Starting StartApp using Java 24.0.2 with PID 11340 (C:\Users\hcruiz\Downloads\Borrar\Como potenciar tu talento\JAVA\JAVA\Modulo66\MicroserviciosRest\Microservicios\target\classes started by hcruiz in C:\Users\hcruiz\Downloads\Borrar\Como potenciar tu talento\JAVA\JAVA\Modulo66\MicroserviciosRest\Microservicios)
+24-08-2026 17:31:28,894-06:00 [restartedMain] INFO  com.ebac.microservicios.StartApp - The following 1 profile is active: "dev"
+24-08-2026 17:31:36,143-06:00 [restartedMain] INFO  com.ebac.microservicios.StartApp - Started StartApp in 8.194 seconds (process running for 9.581)
+24-08-2026 17:31:36,182-06:00 [restartedMain] INFO  com.ebac.microservicios.StartApp - Starting StartApp using Java 24.0.2 with PID 11340 (C:\Users\hcruiz\Downloads\Borrar\Como potenciar tu talento\JAVA\JAVA\Modulo66\MicroserviciosRest\Microservicios\target\classes started by hcruiz in C:\Users\hcruiz\Downloads\Borrar\Como potenciar tu talento\JAVA\JAVA\Modulo66\MicroserviciosRest\Microservicios)
+24-08-2026 17:31:36,182-06:00 [restartedMain] INFO  com.ebac.microservicios.StartApp - The following 1 profile is active: "dev"
+24-08-2026 17:31:37,000-06:00 [restartedMain] INFO  com.ebac.microservicios.StartApp - Started StartApp in 0.851 seconds (process running for 10.438)
+24-08-2026 17:31:44,161-06:00 [http-nio-8081-exec-1] INFO  c.e.m.d.c.UserAccessController - Buscando USUARIO: HCR
+24-08-2026 17:31:44,431-06:00 [http-nio-8082-exec-2] INFO  c.e.m.r.c.d.feign.FeignServiceAccess - Contraseña incorrecta. Verifique su contraseña
+24-08-2026 17:31:44,431-06:00 [http-nio-8082-exec-2] WARN  c.e.m.r.controller.LoginController - Intento de acceso de Usuario sin privilegios
+24-08-2026 17:31:44,431-06:00 [http-nio-8082-exec-2] INFO  c.e.m.r.c.d.feign.FeignServiceAccess - Buscando usuario con UserName: HCR ...
+24-08-2026 17:31:44,437-06:00 [http-nio-8081-exec-2] INFO  c.e.m.d.c.UserAccessController - Buscando USUARIO: HCR
+24-08-2026 17:31:44,444-06:00 [http-nio-8082-exec-2] INFO  c.e.m.r.c.d.feign.FeignServiceAccess - Usuario encontrado: UserAccess(idAccess=2, username=HCR, password=ajua)
+24-08-2026 17:31:48,843-06:00 [http-nio-8081-exec-3] INFO  c.e.m.d.c.UserAccessController - Buscando USUARIO: HCR
+24-08-2026 17:31:48,848-06:00 [http-nio-8082-exec-3] INFO  c.e.m.r.c.d.feign.FeignServiceAccess - Acceso autorizado
+24-08-2026 17:31:48,848-06:00 [http-nio-8082-exec-3] INFO  c.e.m.r.controller.LoginController - Inicio de sesión exitoso
+24-08-2026 17:31:48,881-06:00 [http-nio-8082-exec-4] INFO  c.e.m.r.controller.IndexController - Inicio de sesión con perfil de HCR
+24-08-2026 17:32:04,274-06:00 [http-nio-8082-exec-5] INFO  c.e.m.r.controller.IndexController - Obteniendo directorio
+24-08-2026 17:32:04,274-06:00 [http-nio-8082-exec-5] INFO  c.e.m.r.c.dto.feign.FeinServiceUser - Buscando lista de usuarios...
+24-08-2026 17:32:04,364-06:00 [http-nio-8081-exec-5] WARN  c.e.m.d.controller.UserController - Consulta a tabla Usuarios exitosa, sin obtención de resultados
+24-08-2026 17:32:04,397-06:00 [http-nio-8082-exec-5] INFO  c.e.m.r.c.dto.feign.FeinServiceUser - Usuario(idUser=1, name=Pancracio2, age=12, phones=[])
+24-08-2026 17:32:04,397-06:00 [http-nio-8082-exec-5] INFO  c.e.m.r.c.dto.feign.FeinServiceUser - Usuario(idUser=2, name=Toribio, age=18, phones=[])
+24-08-2026 17:32:04,401-06:00 [http-nio-8081-exec-6] WARN  c.e.m.d.controller.UserController - Consulta a tabla Usuarios exitosa, sin obtención de resultados
+24-08-2026 17:32:04,404-06:00 [http-nio-8082-exec-5] INFO  c.e.m.r.controller.IndexController - Se consiguió 

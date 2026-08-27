@@ -1,6 +1,0 @@
-En este apartado se verá la simulación del consumo de un servicio a través del uso de la
-clase de Spring "RestTemplate"
-
-En esta simulación se observa la creación de la clase RestTemplateCliente para Usuarios, aunque lo
-correcto sería crear una clase mas para Teléfonos, esto se aplicará para Feign (clientes para Usuarios y
-Teléfonos)

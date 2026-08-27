@@ -34,7 +34,7 @@ public class UserController {
     @GetMapping("/Usuarios/{id}")
     public ResponseWrapper<Usuario> getUserById(@PathVariable Long id){
         Optional<Usuario> response=userService.getUserByID(id);
-        response.ifPresentOrElse(user->log.info("Buscando USUARIO: {}",user),()->log.warn("Id: {} no localizado en tabla USUARIOS",id));
+        response.ifPresentOrElse(user->log.info("Buscando USUARIO: {}",user.getName()),()->log.warn("Id: {} no localizado en tabla USUARIOS",id));
         return response.map(user->
             new ResponseWrapper<>(true,"Usuario encontrado",ResponseEntity.ok(user)))
             .orElseGet(()->

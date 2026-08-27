@@ -1,11 +1,11 @@
 package com.ebac.microservicios.client.dto.feign;
 
-import com.ebac.microservicios.client.dto.Usuario;
+import com.ebac.microservicios.renderizado.client.dto.Usuario;
+import com.ebac.microservicios.renderizado.client.dto.feign.FeignApiUserClient;
+import com.ebac.microservicios.renderizado.client.dto.feign.FeinServiceUser;
 import org.junit.jupiter.api.BeforeAll;
 import org.junit.jupiter.api.Test;
 import org.springframework.context.annotation.AnnotationConfigApplicationContext;
-
-import static org.junit.jupiter.api.Assertions.*;
 
 class FeinServiceUserTest {
 
@@ -28,13 +28,13 @@ class FeinServiceUserTest {
 
     @Test
     void getUserByIdTest() {
-        feinServiceUser.getUserById(1);
+        feinServiceUser.getUserById(3);
     }
 
     @Test
     void createUserTest() {
         Usuario newUser= Usuario.builder()
-                .name("ajua")
+                .name("Ajua1")
                 .age(25)
                 .build();
         feinServiceUser.createUser(newUser);
@@ -42,7 +42,7 @@ class FeinServiceUserTest {
 
     @Test
     void updateUserTest() {
-        int id=8;
+        int id=2;
         Usuario newUser= Usuario.builder()
                 .idUser(id)
                 .name("Toribio")

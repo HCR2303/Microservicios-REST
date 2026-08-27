@@ -1,13 +1,13 @@
 package com.ebac.microservicios.client.dto.feign;
 
-import com.ebac.microservicios.client.dto.Phone;
+import com.ebac.microservicios.renderizado.client.dto.Phone;
 
-import com.ebac.microservicios.client.dto.Usuario;
+import com.ebac.microservicios.renderizado.client.dto.Usuario;
+import com.ebac.microservicios.renderizado.client.dto.feign.FeignApiPhoneClient;
+import com.ebac.microservicios.renderizado.client.dto.feign.FeignServicePhone;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.springframework.context.annotation.AnnotationConfigApplicationContext;
-
-import static org.junit.jupiter.api.Assertions.*;
 
 class FeignServicePhoneTest {
 
